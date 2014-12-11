@@ -4,4 +4,4 @@ Wenn eine Use Case oder Userstory im Tracker angelegt wird und diese jemandem zu
 - Bei Userstory: **story-[ISSUE_ID]**
 
 ### Commits innerhalb dieser Branches
-Commits innerhalb brauchen nicht die Issue in der Commitmessage referenzieren, da die ganze Branch ja den Vortschritt dokumentiert. Sobal jedoch die Use Case/Userstory fertig gestellt ist, sollte entweder der letzte Commit oder der Merge auf die Master-Branch auf die Issue im Tracker verweisen.
+Commits innerhalb brauchen nicht die Issue in der Commitmessage referenzieren, da die ganze Branch ja den Vortschritt dokumentiert. Sobald jedoch die Use Case/Userstory fertig gestellt ist, sollte entweder der letzte Commit oder der Merge auf die Master-Branch auf die Issue im Tracker verweisen.
