@@ -1,4 +1,4 @@
-# MookUps
+# Mockups
 ## Ausgeloggter Zustand
 ### Startseite(Ausgeloggt)
 ![Startseite-Ausgeloggt](https://github.com/Hawai-AST/bicycle-tracking/blob/master/wiki/Startseite-Ausgeloggt.png)
