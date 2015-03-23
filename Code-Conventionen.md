@@ -3,4 +3,5 @@ Der Code an sich sollte in Englisch geschrieben sein, das heißt, Methoden, Klas
 
 # Code Style
 Bitte Eclipse entsprechend konfigurieren (auto format on save):
+
 http://stackoverflow.com/a/15655278
